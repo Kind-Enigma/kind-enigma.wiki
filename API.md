@@ -10,4 +10,7 @@ Endpoint: **/api/users**
 ```
 /api/users?first="William" => returns all Users with first name of William
 ```
-
+##### POST:
+* takes JSON formatted key:value pairs (from body params) as per the User schema
+* on success returns new User object
+* on failure returns http status 403 (is this correct?)
