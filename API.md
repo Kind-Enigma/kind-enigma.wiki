@@ -4,7 +4,7 @@ Current API endpoints are prefixed with /api + '/model'
 Endpoint: **/api/user**
 
 ##### GET:
-* return one / many depending on query parameters passed into request object
+* return all / any depending on query parameters passed into request object
 * no params will return all users
 * schema matches will return all partial matches
 ```
@@ -28,3 +28,24 @@ Endpoint: **/api/user/getUserItems**
 ```
 /api/user/getUserItems?CellNumber=(408)-555-1000
 ```
+
+***
+
+## Items
+
+Endpoint: **/api/item**
+
+##### GET:
+* returns all / any depending on query parameters passed in based on Item schema
+* no params returns all Items
+* schema matches with return partial results
+```
+/api/item?ZipCode=95050
+```
+
+##### POST:
+* creates new item
+* take JSON formatted key:value pair matching Item schema
+* on success, returns new Item
+* on failure returns http status 403
+
