@@ -24,7 +24,7 @@ Schema
 * City: String
 * State: String
 * ZipCode: String
-* Images: [ String ] (Array of strings. Images stored in /public/images)
+* Images: \[ String \] (Array of strings. Images stored in /public/images)
 * ListPrice: Number
 * ListPercentage: Number
 * Expert: ObjectId (Assigned when purchased by expert)
