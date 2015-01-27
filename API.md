@@ -15,6 +15,10 @@ Endpoint: **/api/user**
 * on success returns new User object
 * on failure returns http status 403 (is this correct?)
 
+
+***
+
+
 Endpoint: **/api/user/getUserItems**
 
 ##### GET:
