@@ -12,6 +12,9 @@ Schema
 * EbayUsername: String
 * EbayRating: Number
 * Image: String (image stored in /public/images)
+* IsExpert: Boolean
+  * default: false
+  * set to true if user is an expert
 
 #### Items
 Schema
