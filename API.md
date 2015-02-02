@@ -27,6 +27,7 @@ Endpoint: **/api/user/getUserItems**
 * all items belonging to that user are returned or 404 (no items)
 ```
 /api/user/getUserItems?CellNumber=(408)-555-1000
+/api/user/getUserItems?_id=50982340321948023423
 ```
 
 ***
