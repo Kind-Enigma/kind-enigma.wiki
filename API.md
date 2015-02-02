@@ -46,8 +46,34 @@ Endpoint: **/api/item**
 ```
 
 ##### POST:
+* see /api/item/byuser for recommended call
 * if _id value is passed data will update _id item otherwise new item is created
 * take JSON formatted key:value pair matching Item schema
 * on success, returns new Item
 * on failure returns http status 403
+
+***
+
+Endpoint: **/api/byuser**
+
+#### POST:
+* creates new item and assigns Owner._id to user._id from CellNumber user lookup
+* takes JSON formatted key:value pairs matching Item schema
+* on success returns new object
+* failure returns 403
+```
+/api/ite/byuser?CellNumber=2125551000
+```
+
+***
+
+Endpoint: **/api/item/sold**
+
+#### GET:
+* returns all sold items
+
+Endpoint: **/api/item/unsold**
+
+#### GET:
+* returns all unsold items
 
