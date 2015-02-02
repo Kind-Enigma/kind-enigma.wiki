@@ -56,7 +56,7 @@ Endpoint: **/api/item**
 
 Endpoint: **/api/byuser**
 
-#### POST:
+##### POST:
 * creates new item and assigns Owner._id to user._id from CellNumber user lookup
 * takes JSON formatted key:value pairs matching Item schema
 * on success returns new object
@@ -69,11 +69,11 @@ Endpoint: **/api/byuser**
 
 Endpoint: **/api/item/sold**
 
-#### GET:
+##### GET:
 * returns all sold items
 
 Endpoint: **/api/item/unsold**
 
-#### GET:
+##### GET:
 * returns all unsold items
 
