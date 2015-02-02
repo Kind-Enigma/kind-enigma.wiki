@@ -11,6 +11,7 @@ Endpoint: **/api/user**
 /api/user?first="William" => returns all Users with first name of William
 ```
 ##### POST:
+* if _id value is passed data will update _id item otherwise new item is created
 * takes JSON formatted key:value pairs (from body params) as per the User schema
 * on success returns new User object
 * on failure returns http status 403 (is this correct?)
@@ -45,7 +46,7 @@ Endpoint: **/api/item**
 ```
 
 ##### POST:
-* creates new item
+* if _id value is passed data will update _id item otherwise new item is created
 * take JSON formatted key:value pair matching Item schema
 * on success, returns new Item
 * on failure returns http status 403
