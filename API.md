@@ -77,3 +77,22 @@ Endpoint: **/api/item/unsold**
 ##### GET:
 * returns all unsold items
 
+***
+
+## Setup (dev only)
+
+Endpoint: **/api/setup/users**
+
+##### GET:
+* Adds 10 random users with avatar images
+
+Endpoint: **/api/setup/experts**
+
+##### GET:
+* Adds 5 random expert users with avatar images
+
+Endpoint: **/api/setup/items**
+##### GET:
+* Load and parse item.json file
+* Download and save image
+* (Demo data sourced from Target)
